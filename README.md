@@ -26,8 +26,7 @@
 
 - Global Speed
 - Noclip
-- Waypoint Teleport
-- Event Teleport
+- Anchor Teleport
 - Chest Teleport
 - Mob Vacuum
 - Chat Settings
@@ -41,6 +40,7 @@
 
 #### Visuals
 
+- Outfit Changer
 - Hide UI
 - Peeking
 - Uid Changer
