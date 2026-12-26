@@ -53,3 +53,6 @@
 - Save\Load\Reset Config
 - Menu Settings
 - Fps Unlock
+- Gacha URL Fetcher
+- Force Reconnect
+- Fast Exit
